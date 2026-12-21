@@ -1,7 +1,7 @@
 {
-  "version": "1.2.11",
-  "downloadUrl": "https://github.com/Raffilevy/riverpoint-lendtech-intake-updates/releases/download/v1.2.11/Riverpoint-Lendtech-Intake.exe",
-  "sha256": "23cfa405a7417b27012878198dabae02734738cbc84e8bbaf6c3d1361fa9fe5c",
-  "size": 37423696,
-  "notes": "Fixed submissions stopping after the application when Lendtech adds a changing PDF watermark. The app checks the underlying documents before continuing. For other interrupted deals, use Check upload and resume on the original computer. Do not resubmit completed deals."
+  "version": "1.2.12",
+  "downloadUrl": "https://github.com/Raffilevy/riverpoint-lendtech-intake-updates/releases/download/v1.2.12/Riverpoint-Lendtech-Intake.exe",
+  "sha256": "c984fc79d43982967eac3ab54d7c4fc064b3f933abbfee01aac633227c41d12c",
+  "size": 37428293,
+  "notes": "Read supported DocuSign forms with numbered owners and numeric dates. Verify signed applications and statements with rotated pages when Lendtech adds a watermark. Keep originals intact. Do not resubmit deals already completed separately."
 }

@@ -1,7 +1,7 @@
 {
-  "version": "1.2.12",
-  "downloadUrl": "https://github.com/Raffilevy/riverpoint-lendtech-intake-updates/releases/download/v1.2.12/Riverpoint-Lendtech-Intake.exe",
-  "sha256": "c984fc79d43982967eac3ab54d7c4fc064b3f933abbfee01aac633227c41d12c",
-  "size": 37428293,
-  "notes": "Read supported DocuSign forms with numbered owners and numeric dates. Verify signed applications and statements with rotated pages when Lendtech adds a watermark. Keep originals intact. Do not resubmit deals already completed separately."
+  "version": "1.2.13",
+  "downloadUrl": "https://github.com/Raffilevy/riverpoint-lendtech-intake-updates/releases/download/v1.2.13/Riverpoint-Lendtech-Intake.exe",
+  "sha256": "006f2c5325de3aa2826bca43064b593ac482c22e03d587f8c909585a4aaf7fc0",
+  "size": 37434995,
+  "notes": "Upload remaining bank statements even if one document needs checking. Verify the batch together, preserve each upload across restarts and show affected filenames. Improves verification of stamped PDFs."
 }
